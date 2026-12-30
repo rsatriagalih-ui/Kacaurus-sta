@@ -1,0 +1,2358 @@
+{
+  "_watermark": "© ZAV | Kacaurus Final | Watermark ini wajib tetap ada",
+  "_credit": [
+    "ZIP ini dibuat oleh Zulky Al Viero (ZAV)",
+    "TikTok Resmi ZAV: https://www.tiktok.com/@zulky.alviero?_r=1&_t=ZS-9CcNc5bGGAh",
+    "Instagram Resmi ZAV: https://www.instagram.com/kyazrril?cnvx=bzZ2MWlnYXoxNGs3",
+    "Saluran WhatsApp: https://whatsapp.com/channel/0029VbE8oAmHVvTczOQvL03F"
+  ],
+  "format": "kacaurus-story/1",
+  "title": "The Midnight\nVending Machine",
+  "genre": "mystery comedy",
+  "user_premise": "Different original idea in English, around 1 minute long, with all new main character names",
+  "premise": "At a quiet pastel rest stop at night, Bram insists Button 9 dispenses free golden chips, ignoring a yellow tape warning until the night attendant reveals it is actually the lost-and-found chute.",
+  "cast_used": [
+    "char-01",
+    "char-02",
+    "char-03",
+    "char-04"
+  ],
+  "custom_characters": {
+    "char-01": {
+      "source_asset": "assets/characters/char-01/sheet.jpg",
+      "engine_build": {
+        "name": "Evan",
+        "scale": 1,
+        "skin": "#eaa35a",
+        "torso": {
+          "shape": "puffy",
+          "w": 0.56,
+          "h": 0.6,
+          "d": 0.42,
+          "color": "#8f9199"
+        },
+        "collar": true,
+        "sleeves": "long",
+        "sleeve_emblem": {
+          "style": "swirl",
+          "color": "#55525c"
+        },
+        "bottoms": {
+          "type": "shorts",
+          "color": "#26211f"
+        },
+        "feet": {
+          "type": "sandals",
+          "sole": "#232a5c",
+          "strap": "#f4efe6"
+        },
+        "hair_color": "#2b241f",
+        "shoulder": 0.24,
+        "face": {
+          "shape": "square",
+          "eye_gap": 75,
+          "eye_y": 258,
+          "eye_w": 26,
+          "eye_h": 42
+        },
+        "face_default": {},
+        "hair": [
+          {
+            "size": [
+              0.525,
+              0.17,
+              0.48
+            ],
+            "r": 0.035,
+            "pos": [
+              0,
+              0.44,
+              0
+            ]
+          },
+          {
+            "size": [
+              0.52,
+              0.36,
+              0.15
+            ],
+            "r": 0.03,
+            "pos": [
+              0,
+              0.33,
+              -0.175
+            ]
+          },
+          {
+            "size": [
+              0.05,
+              0.17,
+              0.31
+            ],
+            "r": 0.018,
+            "pos": [
+              0.243,
+              0.325,
+              -0.06
+            ],
+            "mirror": true
+          },
+          {
+            "size": [
+              0.115,
+              0.1,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              -0.2,
+              0.329,
+              0.205
+            ],
+            "rot": [
+              0,
+              0,
+              9
+            ],
+            "thin": true
+          },
+          {
+            "size": [
+              0.105,
+              0.1,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              -0.115,
+              0.349,
+              0.205
+            ],
+            "rot": [
+              0,
+              0,
+              -9
+            ],
+            "thin": true
+          },
+          {
+            "size": [
+              0.12,
+              0.1,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              -0.03,
+              0.334,
+              0.205
+            ],
+            "rot": [
+              0,
+              0,
+              9
+            ],
+            "thin": true
+          },
+          {
+            "size": [
+              0.11,
+              0.1,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              0.06,
+              0.354,
+              0.205
+            ],
+            "rot": [
+              0,
+              0,
+              -9
+            ],
+            "thin": true
+          },
+          {
+            "size": [
+              0.095,
+              0.1,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              0.135,
+              0.32,
+              0.205
+            ],
+            "rot": [
+              0,
+              0,
+              9
+            ],
+            "thin": true
+          },
+          {
+            "size": [
+              0.11,
+              0.1,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              0.21,
+              0.349,
+              0.205
+            ],
+            "rot": [
+              0,
+              0,
+              -9
+            ],
+            "thin": true
+          },
+          {
+            "size": [
+              0.085,
+              0.07,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              -0.01,
+              0.54,
+              0
+            ],
+            "rot": [
+              6,
+              0,
+              17
+            ]
+          },
+          {
+            "size": [
+              0.085,
+              0.07,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              0.07,
+              0.54,
+              0.02
+            ],
+            "rot": [
+              6,
+              17,
+              -20
+            ]
+          },
+          {
+            "size": [
+              0.085,
+              0.07,
+              0.075
+            ],
+            "r": 0.02,
+            "pos": [
+              0.02,
+              0.54,
+              -0.06
+            ],
+            "rot": [
+              6,
+              34,
+              6
+            ]
+          }
+        ],
+        "print": [
+          {
+            "op": "curve",
+            "side": "both",
+            "pts": [
+              60,
+              150,
+              256,
+              166,
+              452,
+              150
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "both",
+            "pts": [
+              60,
+              235,
+              256,
+              251,
+              452,
+              235
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "both",
+            "pts": [
+              60,
+              330,
+              256,
+              346,
+              452,
+              330
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "both",
+            "pts": [
+              60,
+              420,
+              256,
+              436,
+              452,
+              420
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "front",
+            "w": 4,
+            "pts": [
+              150,
+              300,
+              190,
+              310,
+              205,
+              345,
+              256,
+              372,
+              307,
+              345,
+              322,
+              310,
+              362,
+              300
+            ]
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 219,
+            "y": 96,
+            "w": 74,
+            "h": 372,
+            "c": "#e9321f",
+            "line": "#8c1d12",
+            "lw": 4
+          },
+          {
+            "op": "ngon",
+            "side": "back",
+            "x": 256,
+            "y": 275,
+            "r": 36,
+            "n": 8,
+            "line": "#4a3023",
+            "lw": 6
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 6,
+            "pts": [
+              256,
+              250,
+              256,
+              275,
+              256,
+              300
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 6,
+            "pts": [
+              234,
+              275,
+              256,
+              275,
+              278,
+              275
+            ]
+          }
+        ]
+      }
+    },
+    "char-02": {
+      "source_asset": "assets/characters/char-02/sheet.jpg",
+      "engine_build": {
+        "name": "Bram",
+        "scale": 1,
+        "skin": "#b8703a",
+        "torso": {
+          "shape": "belly",
+          "w": 0.6,
+          "h": 0.6,
+          "d": 0.44,
+          "color": "#ffd800"
+        },
+        "sleeves": "short",
+        "bottoms": {
+          "type": "shorts",
+          "color": "#2a3d9c"
+        },
+        "feet": {
+          "type": "sandals",
+          "sole": "#232a5c",
+          "strap": "#f4efe6"
+        },
+        "hair_color": "#2b241f",
+        "shoulder": 0.255,
+        "face": {
+          "shape": "square",
+          "eye_gap": 82,
+          "eye_y": 262,
+          "eye_w": 25,
+          "eye_h": 33,
+          "iris": "#5b2d14",
+          "glasses": "#2d2226"
+        },
+        "face_default": {
+          "open": 0.66,
+          "solo": 0
+        },
+        "ear_stud": "#1b1413",
+        "hair": [
+          {
+            "size": [
+              0.525,
+              0.185,
+              0.5
+            ],
+            "r": 0.035,
+            "pos": [
+              0,
+              0.45,
+              0
+            ]
+          },
+          {
+            "size": [
+              0.52,
+              0.36,
+              0.15
+            ],
+            "r": 0.03,
+            "pos": [
+              0,
+              0.33,
+              -0.18
+            ]
+          },
+          {
+            "size": [
+              0.045,
+              0.16,
+              0.29
+            ],
+            "r": 0.016,
+            "pos": [
+              0.243,
+              0.33,
+              -0.08
+            ],
+            "mirror": true
+          }
+        ],
+        "print": [
+          {
+            "op": "curve",
+            "side": "both",
+            "c": "#a86f00",
+            "pts": [
+              60,
+              462,
+              256,
+              476,
+              452,
+              462
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "both",
+            "w": 4,
+            "c": "#a86f00",
+            "pts": [
+              96,
+              150,
+              110,
+              190,
+              104,
+              230
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "both",
+            "w": 4,
+            "c": "#a86f00",
+            "pts": [
+              416,
+              150,
+              402,
+              190,
+              408,
+              230
+            ]
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 140,
+            "y": 140,
+            "w": 82,
+            "h": 84,
+            "line": "#a86f00",
+            "lw": 4
+          },
+          {
+            "op": "curve",
+            "side": "front",
+            "w": 3,
+            "c": "#a86f00",
+            "pts": [
+              140,
+              158,
+              181,
+              162,
+              222,
+              158
+            ]
+          },
+          {
+            "op": "poly",
+            "side": "back",
+            "c": "#262e6b",
+            "pts": [
+              196,
+              170,
+              318,
+              170,
+              318,
+              212,
+              264,
+              360,
+              214,
+              360,
+              264,
+              216,
+              196,
+              216
+            ]
+          }
+        ]
+      }
+    },
+    "char-03": {
+      "source_asset": "assets/characters/char-03/sheet.jpg",
+      "engine_build": {
+        "name": "Mina",
+        "scale": 0.845,
+        "skin": "#ecb06c",
+        "torso": {
+          "shape": "belly",
+          "w": 0.53,
+          "h": 0.56,
+          "d": 0.38,
+          "color": "#f283b4"
+        },
+        "sleeves": "short",
+        "sleeve_emblem": {
+          "style": "swirl",
+          "color": "#c04a86"
+        },
+        "bottoms": {
+          "type": "shorts",
+          "color": "#3f74b8"
+        },
+        "feet": {
+          "type": "sneakers",
+          "color": "#f6f4ef",
+          "accent": "#2fc3d3",
+          "accent2": "#d765c6"
+        },
+        "hair_color": "#2b241f",
+        "shoulder": 0.225,
+        "face": {
+          "shape": "square",
+          "eye_gap": 84,
+          "eye_y": 258,
+          "eye_w": 26,
+          "eye_h": 42
+        },
+        "face_default": {
+          "mc": 0.7
+        },
+        "pigtails": {
+          "tie": "#e5281c"
+        },
+        "studs": {
+          "color": "#ffcf1e",
+          "x": 0.122,
+          "y": 0.262
+        },
+        "hair": [
+          {
+            "size": [
+              0.53,
+              0.2,
+              0.48
+            ],
+            "r": 0.04,
+            "pos": [
+              0,
+              0.44,
+              0
+            ]
+          },
+          {
+            "size": [
+              0.5,
+              0.11,
+              0.09
+            ],
+            "r": 0.03,
+            "pos": [
+              0,
+              0.372,
+              0.215
+            ]
+          },
+          {
+            "size": [
+              0.525,
+              0.37,
+              0.16
+            ],
+            "r": 0.03,
+            "pos": [
+              0,
+              0.33,
+              -0.175
+            ]
+          },
+          {
+            "size": [
+              0.05,
+              0.17,
+              0.31
+            ],
+            "r": 0.018,
+            "pos": [
+              0.243,
+              0.325,
+              -0.06
+            ],
+            "mirror": true
+          }
+        ],
+        "print": [
+          {
+            "op": "star",
+            "side": "front",
+            "x": 256,
+            "y": 192,
+            "r": 86,
+            "c": "#ffd21c",
+            "line": "#dc9200",
+            "lw": 7
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 132,
+            "y": -8,
+            "w": 40,
+            "h": 318,
+            "c": "#3f74b8",
+            "line": "#23467a",
+            "lw": 5
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 340,
+            "y": -8,
+            "w": 40,
+            "h": 318,
+            "c": "#3f74b8",
+            "line": "#23467a",
+            "lw": 5
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 122,
+            "y": 296,
+            "w": 268,
+            "h": 224,
+            "c": "#3f74b8",
+            "line": "#23467a",
+            "lw": 5
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 198,
+            "y": 346,
+            "w": 116,
+            "h": 74,
+            "line": "#23467a",
+            "lw": 4
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 0,
+            "y": 392,
+            "w": 512,
+            "h": 124,
+            "c": "#3f74b8"
+          },
+          {
+            "op": "rect",
+            "side": "front",
+            "x": 198,
+            "y": 346,
+            "w": 116,
+            "h": 74,
+            "line": "#23467a",
+            "lw": 4
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 48,
+            "c": "#23467a",
+            "a": 1,
+            "pts": [
+              120,
+              0,
+              235,
+              165,
+              350,
+              330
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 48,
+            "c": "#23467a",
+            "a": 1,
+            "pts": [
+              392,
+              0,
+              277,
+              165,
+              162,
+              330
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 38,
+            "c": "#3f74b8",
+            "a": 1,
+            "pts": [
+              120,
+              0,
+              235,
+              165,
+              350,
+              330
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 38,
+            "c": "#3f74b8",
+            "a": 1,
+            "pts": [
+              392,
+              0,
+              277,
+              165,
+              162,
+              330
+            ]
+          },
+          {
+            "op": "rect",
+            "side": "back",
+            "x": 0,
+            "y": 318,
+            "w": 512,
+            "h": 200,
+            "c": "#3f74b8"
+          },
+          {
+            "op": "curve",
+            "side": "back",
+            "w": 4,
+            "c": "#23467a",
+            "pts": [
+              256,
+              326,
+              256,
+              420,
+              256,
+              512
+            ]
+          }
+        ]
+      }
+    },
+    "char-04": {
+      "source_asset": "assets/characters/char-04/sheet.jpg",
+      "engine_build": {
+        "name": "Nadia",
+        "scale": 1.04,
+        "skin": "#e9ac5f",
+        "torso": {
+          "shape": "plain",
+          "w": 0.52,
+          "h": 0.6,
+          "d": 0.38,
+          "color": "#8163b3"
+        },
+        "sleeves": "long",
+        "sleeve_emblem": {
+          "style": "cross",
+          "color": "#2c2558"
+        },
+        "bottoms": {
+          "type": "skirt",
+          "color": "#8163b3"
+        },
+        "feet": {
+          "type": "flats",
+          "color": "#23264d"
+        },
+        "headwear": {
+          "type": "hijab",
+          "color": "#de8a99",
+          "lining": "#b8697a"
+        },
+        "shoulder": 0.225,
+        "face": {
+          "shape": "oval",
+          "eye_gap": 100,
+          "eye_y": 246,
+          "eye_w": 25,
+          "eye_h": 34
+        },
+        "face_default": {
+          "open": 0.62,
+          "mc": 0.1
+        },
+        "hair": [],
+        "print": [
+          {
+            "op": "curve",
+            "side": "both",
+            "c": "#4a3370",
+            "pts": [
+              50,
+              330,
+              256,
+              346,
+              462,
+              330
+            ]
+          },
+          {
+            "op": "curve",
+            "side": "both",
+            "w": 4,
+            "c": "#4a3370",
+            "pts": [
+              70,
+              420,
+              256,
+              430,
+              450,
+              420
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "duration": 60,
+  "duration_requested_by_user": true,
+  "fps": 24,
+  "size": [
+    1080,
+    1920
+  ],
+  "beats": [
+    {
+      "t": 0,
+      "name": "hook",
+      "what": "Evan, Bram, and Mina stop at a glowing pastel vending machine at midnight."
+    },
+    {
+      "t": 8,
+      "name": "setup",
+      "what": "Bram brags about Button 9 while ignoring Mina's warning about the yellow tape note."
+    },
+    {
+      "t": 20,
+      "name": "escalation",
+      "what": "Bram knocks twice, presses Button 9, and out pops a rubber duck and a tiny bell instead of chips."
+    },
+    {
+      "t": 36,
+      "name": "turn",
+      "what": "Nadia arrives calmly and reveals Button 9 is actually the depot lost-and-found chute."
+    },
+    {
+      "t": 48.5,
+      "name": "button",
+      "what": "Mina reunites with her missing duck, Nadia hands Bram a juice box, and Bram still calls it a free win."
+    }
+  ],
+  "prop_defs": {
+    "potted_bush": {
+      "parts": [
+        {
+          "shape": "taper",
+          "size": [
+            0.42,
+            0.36,
+            0.42
+          ],
+          "top": 1.15,
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "color": "#c98a4b"
+        },
+        {
+          "shape": "ball",
+          "size": [
+            0.54,
+            0.46,
+            0.5
+          ],
+          "pos": [
+            0,
+            0.52,
+            0
+          ],
+          "color": "#5da03c"
+        },
+        {
+          "shape": "ball",
+          "size": [
+            0.34,
+            0.3,
+            0.32
+          ],
+          "pos": [
+            0.16,
+            0.68,
+            0.08
+          ],
+          "color": "#6fb545"
+        }
+      ]
+    },
+    "bench_def": {
+      "parts": [
+        {
+          "shape": "rbox",
+          "size": [
+            1.35,
+            0.08,
+            0.42
+          ],
+          "pos": [
+            0,
+            0.44,
+            0
+          ],
+          "color": "#db9352"
+        },
+        {
+          "shape": "rbox",
+          "size": [
+            1.35,
+            0.36,
+            0.07
+          ],
+          "pos": [
+            0,
+            0.72,
+            -0.18
+          ],
+          "color": "#b87a48"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.42,
+            0.36
+          ],
+          "pos": [
+            -0.55,
+            0.21,
+            0
+          ],
+          "color": "#58627a"
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.42,
+            0.36
+          ],
+          "pos": [
+            0.55,
+            0.21,
+            0
+          ],
+          "color": "#58627a"
+        }
+      ]
+    }
+  },
+  "sets": {
+    "depot": {
+      "mood": "night",
+      "fog": 0.14,
+      "ground": {
+        "color": "#7d6f8f",
+        "color2": "#6b5e7d",
+        "pattern": "tiles",
+        "size": 2.4
+      },
+      "sky": {
+        "colors": [
+          "#141c3e",
+          "#3d5080"
+        ],
+        "clouds": 0.25,
+        "disc": {
+          "x": 0.74,
+          "y": 0.22,
+          "r": 0.032,
+          "color": "#fff1c4"
+        }
+      },
+      "lights": [
+        {
+          "at": [
+            -1.45,
+            2.55,
+            -0.8
+          ],
+          "color": "#ffe2ae",
+          "power": 2.1
+        },
+        {
+          "at": [
+            0,
+            1.35,
+            -0.95
+          ],
+          "color": "#7fe8ff",
+          "power": 1.6
+        },
+        {
+          "at": [
+            0,
+            1.25,
+            -0.9
+          ],
+          "color": "#ff8a78",
+          "power": 1.2,
+          "from": 24.8,
+          "until": 29,
+          "flicker": true
+        }
+      ],
+      "props": [
+        {
+          "id": "vending_machine",
+          "at": [
+            0,
+            0,
+            -1.65
+          ],
+          "parts": [
+            {
+              "shape": "rbox",
+              "size": [
+                1.18,
+                2.12,
+                0.76
+              ],
+              "pos": [
+                0,
+                1.06,
+                0
+              ],
+              "color": "#8fb7a3"
+            },
+            {
+              "shape": "rbox",
+              "size": [
+                1.24,
+                0.14,
+                0.82
+              ],
+              "pos": [
+                0,
+                2.15,
+                0
+              ],
+              "color": "#5c975b"
+            },
+            {
+              "shape": "rbox",
+              "size": [
+                0.76,
+                1.02,
+                0.06
+              ],
+              "pos": [
+                -0.14,
+                1.38,
+                0.37
+              ],
+              "color": "#7fe8ff",
+              "glow": 0.55
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.68,
+                0.06,
+                0.08
+              ],
+              "pos": [
+                -0.14,
+                1.56,
+                0.39
+              ],
+              "color": "#f1e4c3"
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.68,
+                0.06,
+                0.08
+              ],
+              "pos": [
+                -0.14,
+                1.24,
+                0.39
+              ],
+              "color": "#f1e4c3"
+            },
+            {
+              "shape": "rbox",
+              "size": [
+                0.22,
+                0.72,
+                0.06
+              ],
+              "pos": [
+                0.4,
+                1.32,
+                0.37
+              ],
+              "color": "#4b8fc4"
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.14,
+                0.14,
+                0.07
+              ],
+              "pos": [
+                0.4,
+                1.12,
+                0.39
+              ],
+              "color": "#f3ca04",
+              "glow": 0.75,
+              "flicker": true
+            },
+            {
+              "shape": "rbox",
+              "size": [
+                0.78,
+                0.36,
+                0.12
+              ],
+              "pos": [
+                -0.14,
+                0.36,
+                0.36
+              ],
+              "color": "#2a2d48"
+            }
+          ]
+        },
+        {
+          "id": "tape_note",
+          "at": [
+            0.4,
+            0.78,
+            -1.16
+          ],
+          "solid": false,
+          "parts": [
+            {
+              "shape": "sign",
+              "size": [
+                0.28,
+                0.16,
+                0.015
+              ],
+              "pos": [
+                0,
+                0.08,
+                0
+              ],
+              "color": "#f3ca04",
+              "color2": "#3a2418",
+              "text": "9: LOST"
+            }
+          ]
+        },
+        {
+          "id": "rubber_duck",
+          "at": [
+            -0.08,
+            0.28,
+            -1.48
+          ],
+          "solid": false,
+          "grip": [
+            0,
+            0.06,
+            0
+          ],
+          "parts": [
+            {
+              "shape": "ball",
+              "size": [
+                0.24,
+                0.18,
+                0.28
+              ],
+              "pos": [
+                0,
+                0.09,
+                0
+              ],
+              "color": "#f3ca04"
+            },
+            {
+              "shape": "ball",
+              "size": [
+                0.16,
+                0.16,
+                0.16
+              ],
+              "pos": [
+                0,
+                0.22,
+                0.08
+              ],
+              "color": "#ffd800"
+            },
+            {
+              "shape": "cone",
+              "size": [
+                0.08,
+                0.08,
+                0.08
+              ],
+              "pos": [
+                0,
+                0.2,
+                0.18
+              ],
+              "rot": [
+                90,
+                0,
+                0
+              ],
+              "color": "#d9502f"
+            }
+          ]
+        },
+        {
+          "id": "tiny_bell",
+          "at": [
+            0.16,
+            0.28,
+            -1.48
+          ],
+          "solid": false,
+          "parts": [
+            {
+              "shape": "dome",
+              "size": [
+                0.14,
+                0.12,
+                0.14
+              ],
+              "pos": [
+                0,
+                0.02,
+                0
+              ],
+              "color": "#ffe2ae",
+              "gloss": 0.6
+            },
+            {
+              "shape": "ball",
+              "size": [
+                0.05,
+                0.05,
+                0.05
+              ],
+              "pos": [
+                0,
+                0.15,
+                0
+              ],
+              "color": "#d55634"
+            }
+          ]
+        },
+        {
+          "id": "juice_box",
+          "at": [
+            3.2,
+            0,
+            0.32
+          ],
+          "solid": false,
+          "grip": [
+            0,
+            0.08,
+            0
+          ],
+          "parts": [
+            {
+              "shape": "rbox",
+              "size": [
+                0.14,
+                0.22,
+                0.1
+              ],
+              "pos": [
+                0,
+                0.11,
+                0
+              ],
+              "color": "#f3a35a"
+            },
+            {
+              "shape": "cyl",
+              "size": [
+                0.025,
+                0.12,
+                0.025
+              ],
+              "pos": [
+                0.03,
+                0.26,
+                0
+              ],
+              "rot": [
+                0,
+                0,
+                -18
+              ],
+              "color": "#f1ece2"
+            }
+          ]
+        },
+        {
+          "id": "streetlamp",
+          "at": [
+            -1.85,
+            0,
+            -1.35
+          ],
+          "parts": [
+            {
+              "shape": "cyl",
+              "size": [
+                0.1,
+                2.75,
+                0.1
+              ],
+              "pos": [
+                0,
+                1.375,
+                0
+              ],
+              "color": "#58627a"
+            },
+            {
+              "shape": "rbox",
+              "size": [
+                0.58,
+                0.08,
+                0.08
+              ],
+              "pos": [
+                0.26,
+                2.72,
+                0
+              ],
+              "color": "#58627a"
+            },
+            {
+              "shape": "dome",
+              "size": [
+                0.36,
+                0.18,
+                0.36
+              ],
+              "pos": [
+                0.46,
+                2.58,
+                0
+              ],
+              "color": "#ffe2ae",
+              "glow": 0.85,
+              "flicker": true
+            }
+          ]
+        },
+        {
+          "id": "back_wall",
+          "at": [
+            0,
+            0,
+            -3.5
+          ],
+          "parts": [
+            {
+              "shape": "box",
+              "size": [
+                9.5,
+                3.2,
+                0.35
+              ],
+              "pos": [
+                0,
+                1.6,
+                0
+              ],
+              "color": "#5f7ca8"
+            },
+            {
+              "shape": "box",
+              "size": [
+                9.6,
+                0.28,
+                1.15
+              ],
+              "pos": [
+                0,
+                3.05,
+                0.45
+              ],
+              "color": "#d55634"
+            },
+            {
+              "shape": "box",
+              "size": [
+                9.6,
+                0.14,
+                1.16
+              ],
+              "pos": [
+                0,
+                2.86,
+                0.45
+              ],
+              "color": "#f1e4c3"
+            }
+          ]
+        },
+        {
+          "use": "bench_def",
+          "id": "bench",
+          "at": [
+            -1.65,
+            0,
+            -0.35
+          ],
+          "rot": 18
+        },
+        {
+          "id": "trash_bin",
+          "at": [
+            1.85,
+            0,
+            -1.45
+          ],
+          "parts": [
+            {
+              "shape": "rbox",
+              "size": [
+                0.48,
+                0.72,
+                0.48
+              ],
+              "pos": [
+                0,
+                0.36,
+                0
+              ],
+              "color": "#6f86a3"
+            },
+            {
+              "shape": "rbox",
+              "size": [
+                0.54,
+                0.1,
+                0.54
+              ],
+              "pos": [
+                0,
+                0.74,
+                0
+              ],
+              "color": "#4b8fc4"
+            }
+          ]
+        },
+        {
+          "use": "potted_bush",
+          "at": [
+            -1.62,
+            0,
+            1.25
+          ],
+          "scale": 0.92
+        },
+        {
+          "use": "potted_bush",
+          "at": [
+            2.42,
+            0,
+            1.15
+          ],
+          "scale": 0.95
+        }
+      ]
+    }
+  },
+  "shots": [
+    {
+      "t": 0,
+      "set": "depot",
+      "note": "Arriving at the glowing vending machine",
+      "camera": {
+        "size": "wide",
+        "on": [
+          "char-01",
+          "char-02",
+          "char-03",
+          "vending_machine"
+        ],
+        "angle": 4,
+        "height": 9,
+        "move": "static"
+      },
+      "stage": {
+        "char-01": {
+          "at": [
+            -0.95,
+            0.35
+          ],
+          "face": 22,
+          "expression": "doubt"
+        },
+        "char-02": {
+          "at": [
+            0.05,
+            0.15
+          ],
+          "face": 0,
+          "expression": "confident"
+        },
+        "char-03": {
+          "at": [
+            0.95,
+            0.38
+          ],
+          "face": -20,
+          "expression": "curious"
+        },
+        "char-04": {
+          "at": [
+            3.2,
+            0.32
+          ],
+          "face": -90,
+          "expression": "neutral",
+          "holding": "juice_box"
+        }
+      }
+    },
+    {
+      "t": 4,
+      "set": "depot",
+      "note": "Bram promises free golden chips",
+      "camera": {
+        "size": "medium",
+        "on": "char-02",
+        "angle": -15,
+        "move": "push"
+      }
+    },
+    {
+      "t": 8,
+      "set": "depot",
+      "note": "Evan doubts the plan",
+      "camera": {
+        "size": "medium",
+        "on": "char-01",
+        "angle": 18,
+        "move": "static"
+      }
+    },
+    {
+      "t": 12,
+      "set": "depot",
+      "note": "Insert on the yellow warning tape",
+      "camera": {
+        "size": "insert",
+        "on": "tape_note",
+        "angle": 0,
+        "height": 2,
+        "move": "push"
+      }
+    },
+    {
+      "t": 16,
+      "set": "depot",
+      "note": "Bram brushes off Mina's warning",
+      "camera": {
+        "size": "medium",
+        "on": [
+          "char-02",
+          "char-03"
+        ],
+        "angle": -12,
+        "move": "static"
+      }
+    },
+    {
+      "t": 20,
+      "set": "depot",
+      "note": "Bram knocks twice on the machine",
+      "camera": {
+        "size": "full",
+        "on": [
+          "char-02",
+          "vending_machine"
+        ],
+        "angle": -14,
+        "height": 16,
+        "move": "push"
+      }
+    },
+    {
+      "t": 24.5,
+      "set": "depot",
+      "note": "Bram proudly presses Button 9",
+      "camera": {
+        "size": "full",
+        "on": [
+          "char-02",
+          "vending_machine"
+        ],
+        "angle": 10,
+        "height": 14,
+        "move": "push"
+      }
+    },
+    {
+      "t": 28.5,
+      "set": "depot",
+      "note": "Duck and bell pop out of the chute",
+      "camera": {
+        "size": "insert",
+        "on": "rubber_duck",
+        "angle": 8,
+        "height": 10,
+        "move": "static"
+      }
+    },
+    {
+      "t": 32.5,
+      "set": "depot",
+      "note": "Evan and Bram react in shock",
+      "camera": {
+        "size": "medium",
+        "on": [
+          "char-01",
+          "char-02"
+        ],
+        "angle": 15,
+        "move": "static",
+        "handheld": 0.35
+      }
+    },
+    {
+      "t": 36,
+      "set": "depot",
+      "note": "Nadia walks in calmly",
+      "camera": {
+        "size": "full",
+        "on": [
+          "char-04",
+          "char-02"
+        ],
+        "angle": -22,
+        "move": "pan_left"
+      }
+    },
+    {
+      "t": 40.5,
+      "set": "depot",
+      "note": "Nadia points to the tape label",
+      "camera": {
+        "size": "medium",
+        "on": [
+          "char-04",
+          "vending_machine"
+        ],
+        "angle": 10,
+        "move": "push"
+      }
+    },
+    {
+      "t": 44.5,
+      "set": "depot",
+      "note": "Mina hugs her missing rubber duck",
+      "camera": {
+        "size": "close",
+        "on": "char-03",
+        "angle": -14,
+        "move": "push"
+      }
+    },
+    {
+      "t": 48.5,
+      "set": "depot",
+      "note": "Evan teases a slumped Bram",
+      "camera": {
+        "size": "medium",
+        "on": [
+          "char-01",
+          "char-02"
+        ],
+        "angle": 16,
+        "move": "static"
+      }
+    },
+    {
+      "t": 52.5,
+      "set": "depot",
+      "note": "Nadia gives Bram a juice box",
+      "camera": {
+        "size": "medium",
+        "on": [
+          "char-04",
+          "char-02"
+        ],
+        "angle": -10,
+        "height": 6,
+        "move": "orbit"
+      }
+    },
+    {
+      "t": 56,
+      "set": "depot",
+      "note": "Warm comedy group ending",
+      "camera": {
+        "size": "wide",
+        "on": "all",
+        "angle": 6,
+        "height": 9,
+        "move": "pull"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "t": 0.6,
+      "who": "char-01",
+      "do": "look_around",
+      "dur": 2.2,
+      "expression": "doubt"
+    },
+    {
+      "t": 0.8,
+      "who": "char-03",
+      "do": "look",
+      "at": "tape_note",
+      "dur": 2,
+      "expression": "curious"
+    },
+    {
+      "t": 4.2,
+      "who": "char-02",
+      "do": "flex",
+      "dur": 1.6,
+      "expression": "confident"
+    },
+    {
+      "t": 6,
+      "who": "char-02",
+      "do": "point",
+      "at": "vending_machine",
+      "dur": 1.4,
+      "expression": "proud"
+    },
+    {
+      "t": 8.2,
+      "who": "char-01",
+      "do": "shrug",
+      "dur": 1.6,
+      "expression": "doubt"
+    },
+    {
+      "t": 12.2,
+      "who": "char-03",
+      "do": "point",
+      "at": "tape_note",
+      "dur": 1.8,
+      "expression": "curious"
+    },
+    {
+      "t": 16.2,
+      "who": "char-02",
+      "do": "wave",
+      "dur": 1.2,
+      "expression": "smug"
+    },
+    {
+      "t": 17.6,
+      "who": "char-03",
+      "do": "think",
+      "dur": 1.8,
+      "expression": "worried"
+    },
+    {
+      "t": 20.1,
+      "who": "char-02",
+      "do": "walk",
+      "to": [
+        0.12,
+        -0.78
+      ],
+      "face": 180,
+      "dur": 1.5,
+      "expression": "determined"
+    },
+    {
+      "t": 21.8,
+      "who": "char-02",
+      "do": "knock",
+      "dur": 1.4,
+      "expression": "determined"
+    },
+    {
+      "t": 24.7,
+      "who": "char-02",
+      "do": "reach",
+      "at": "vending_machine",
+      "dur": 1.2,
+      "expression": "proud"
+    },
+    {
+      "t": 26.2,
+      "who": "char-02",
+      "do": "turn",
+      "to": 0,
+      "dur": 0.6,
+      "expression": "happy"
+    },
+    {
+      "t": 28.8,
+      "do": "move_object",
+      "object": "rubber_duck",
+      "to": [
+        -0.1,
+        0.02,
+        -0.72
+      ],
+      "dur": 1,
+      "arc": 0.22,
+      "ease": "fall"
+    },
+    {
+      "t": 29.8,
+      "do": "move_object",
+      "object": "tiny_bell",
+      "to": [
+        0.36,
+        0.02,
+        -0.78
+      ],
+      "dur": 0.9,
+      "arc": 0.18,
+      "ease": "fall"
+    },
+    {
+      "t": 32.6,
+      "who": "char-01",
+      "do": "startle",
+      "dur": 1.2,
+      "expression": "shocked"
+    },
+    {
+      "t": 32.8,
+      "who": "char-02",
+      "do": "facepalm",
+      "dur": 1.8,
+      "expression": "confused"
+    },
+    {
+      "t": 36.1,
+      "who": "char-04",
+      "do": "walk",
+      "to": [
+        1.72,
+        0.28
+      ],
+      "face": -90,
+      "dur": 2.4,
+      "expression": "neutral"
+    },
+    {
+      "t": 40.7,
+      "who": "char-04",
+      "do": "point",
+      "at": "tape_note",
+      "dur": 1.6,
+      "expression": "warm"
+    },
+    {
+      "t": 42.6,
+      "who": "char-03",
+      "do": "walk",
+      "to": [
+        -0.08,
+        -0.28
+      ],
+      "face": 180,
+      "dur": 1.6,
+      "expression": "happy"
+    },
+    {
+      "t": 44.6,
+      "who": "char-03",
+      "do": "pick",
+      "object": "rubber_duck",
+      "hands": 2,
+      "dur": 1.1,
+      "expression": "happy"
+    },
+    {
+      "t": 46,
+      "who": "char-03",
+      "do": "turn",
+      "to": 0,
+      "dur": 0.7,
+      "expression": "laugh"
+    },
+    {
+      "t": 48.6,
+      "who": "char-02",
+      "do": "slump",
+      "dur": 1.8,
+      "expression": "shy"
+    },
+    {
+      "t": 48.7,
+      "who": "char-01",
+      "do": "laugh",
+      "dur": 1.8,
+      "expression": "laugh"
+    },
+    {
+      "t": 50.8,
+      "who": "char-02",
+      "do": "walk",
+      "to": [
+        0.92,
+        0.28
+      ],
+      "face": 90,
+      "dur": 1.4,
+      "expression": "shy"
+    },
+    {
+      "t": 52.7,
+      "who": "char-04",
+      "do": "give",
+      "to": "char-02",
+      "dur": 1.6,
+      "expression": "warm"
+    },
+    {
+      "t": 54.6,
+      "who": "char-02",
+      "do": "nod",
+      "dur": 1,
+      "expression": "smile"
+    },
+    {
+      "t": 56.2,
+      "who": "char-03",
+      "do": "dance",
+      "dur": 3,
+      "expression": "happy"
+    },
+    {
+      "t": 56.4,
+      "who": "char-01",
+      "do": "clap",
+      "dur": 2.8,
+      "expression": "happy"
+    },
+    {
+      "t": 56.5,
+      "who": "char-04",
+      "do": "nod",
+      "dur": 2.2,
+      "expression": "warm"
+    },
+    {
+      "t": 56.8,
+      "who": "char-02",
+      "do": "salute",
+      "dur": 2.2,
+      "expression": "proud"
+    }
+  ],
+  "lines": [
+    {
+      "who": "narrator",
+      "t": 0.6,
+      "dur": 2.8,
+      "text": "Never trust a vending machine at midnight."
+    },
+    {
+      "who": "char-02",
+      "t": 4.2,
+      "dur": 2.8,
+      "text": "Button nine gives free golden chips!",
+      "expression": "confident",
+      "to": "char-01"
+    },
+    {
+      "who": "char-01",
+      "t": 8.4,
+      "dur": 2.6,
+      "text": "That sounds fake. Like, totally fake.",
+      "expression": "doubt",
+      "to": "char-02"
+    },
+    {
+      "who": "char-03",
+      "t": 12.5,
+      "dur": 2.8,
+      "text": "Hey, there is a yellow note here.",
+      "expression": "curious",
+      "to": "char-02"
+    },
+    {
+      "who": "char-02",
+      "t": 16.4,
+      "dur": 2.6,
+      "text": "Ignore it. Watch a master work.",
+      "expression": "smug",
+      "to": "char-03"
+    },
+    {
+      "who": "char-01",
+      "t": 21.8,
+      "dur": 2.4,
+      "text": "Whoa, why is it humming now?",
+      "expression": "worried",
+      "to": "char-02"
+    },
+    {
+      "who": "char-02",
+      "t": 24.8,
+      "dur": 2.2,
+      "text": "Jackpot time! Get ready!",
+      "expression": "proud",
+      "to": "char-01"
+    },
+    {
+      "who": "narrator",
+      "t": 29,
+      "dur": 2.8,
+      "text": "Wait. That is definitely not chips."
+    },
+    {
+      "who": "char-02",
+      "t": 32.9,
+      "dur": 2.6,
+      "text": "Okay, maybe it is a bonus prize?",
+      "expression": "confused",
+      "to": "char-01"
+    },
+    {
+      "who": "char-04",
+      "t": 36.8,
+      "dur": 3,
+      "text": "Who pressed the lost-and-found chute again?",
+      "expression": "neutral",
+      "to": "char-02"
+    },
+    {
+      "who": "char-04",
+      "t": 40.9,
+      "dur": 2.8,
+      "text": "That tape says chute nine: lost items.",
+      "expression": "warm",
+      "to": "char-02"
+    },
+    {
+      "who": "char-03",
+      "t": 45,
+      "dur": 2.8,
+      "text": "My duck! I lost him Tuesday!",
+      "expression": "happy",
+      "to": "char-04"
+    },
+    {
+      "who": "char-01",
+      "t": 48.9,
+      "dur": 2.8,
+      "text": "Great job, detective. Zero chips.",
+      "expression": "laugh",
+      "to": "char-02"
+    },
+    {
+      "who": "char-04",
+      "t": 52.8,
+      "dur": 2.6,
+      "text": "Here. A real snack for trying.",
+      "expression": "warm",
+      "to": "char-02"
+    },
+    {
+      "who": "char-02",
+      "t": 56.6,
+      "dur": 2.6,
+      "text": "Still counts as a free win!",
+      "expression": "proud",
+      "to": "char-01"
+    }
+  ],
+  "fx": [
+    {
+      "type": "fireflies",
+      "t": 0,
+      "dur": 60,
+      "at": [
+        -0.8,
+        1.8,
+        -0.4
+      ],
+      "radius": 3,
+      "amount": 0.7
+    },
+    {
+      "type": "dustmotes",
+      "t": 0,
+      "dur": 60,
+      "at": [
+        0,
+        1.6,
+        -1
+      ],
+      "radius": 2.5,
+      "amount": 0.8
+    },
+    {
+      "type": "sparkle",
+      "t": 21.8,
+      "dur": 2.6,
+      "on": "vending_machine",
+      "radius": 0.7,
+      "amount": 1
+    },
+    {
+      "type": "flash",
+      "t": 25.4,
+      "dur": 0.45,
+      "color": "#c8fbff",
+      "amount": 0.75
+    },
+    {
+      "type": "steam",
+      "t": 25.5,
+      "dur": 2.6,
+      "at": [
+        -0.08,
+        0.4,
+        -1.2
+      ],
+      "amount": 1.6
+    },
+    {
+      "type": "shake",
+      "t": 28.7,
+      "dur": 0.55,
+      "amount": 0.45
+    },
+    {
+      "type": "sparkle",
+      "t": 44.6,
+      "dur": 4,
+      "on": "rubber_duck",
+      "radius": 0.4,
+      "amount": 1.4
+    },
+    {
+      "type": "confetti",
+      "t": 56.2,
+      "dur": 3.6,
+      "at": [
+        0.2,
+        2,
+        0
+      ],
+      "radius": 2.2,
+      "amount": 1.2
+    }
+  ],
+  "bgm": {
+    "cues": [
+      {
+        "t": 0,
+        "style": "mystery",
+        "gain": 0.8
+      },
+      {
+        "t": 20,
+        "style": "sneaky",
+        "gain": 0.85
+      },
+      {
+        "t": 28.5,
+        "style": "chaos",
+        "gain": 0.85
+      },
+      {
+        "t": 36,
+        "style": "warm",
+        "gain": 0.8
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "t": 0.2,
+      "type": "crickets",
+      "gain": 0.45
+    },
+    {
+      "t": 12.2,
+      "type": "chime",
+      "gain": 0.55
+    },
+    {
+      "t": 21.9,
+      "type": "knock",
+      "gain": 0.85
+    },
+    {
+      "t": 22.3,
+      "type": "knock",
+      "gain": 0.85
+    },
+    {
+      "t": 25.3,
+      "type": "beep",
+      "gain": 0.9
+    },
+    {
+      "t": 25.6,
+      "type": "boing",
+      "gain": 0.8
+    },
+    {
+      "t": 28.9,
+      "type": "pop",
+      "gain": 0.9
+    },
+    {
+      "t": 29.8,
+      "type": "clink",
+      "gain": 0.8
+    },
+    {
+      "t": 32.8,
+      "type": "boing_down",
+      "gain": 0.75
+    },
+    {
+      "t": 36.5,
+      "type": "step",
+      "gain": 0.55
+    },
+    {
+      "t": 44.8,
+      "type": "ding",
+      "gain": 0.75
+    },
+    {
+      "t": 53.3,
+      "type": "pop",
+      "gain": 0.65
+    },
+    {
+      "t": 56.5,
+      "type": "tada",
+      "gain": 0.85
+    }
+  ],
+  "camera_notes": "Pastel night depot framing with one orbit saved for the juice-box moment at shot 14.",
+  "lighting_notes": "Warm streetlamp from the left paired with cyan glow from the vending machine window."
+}
